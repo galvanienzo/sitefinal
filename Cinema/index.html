@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CinePonto</title>
+
+  <!-- Fonte Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --wine:#501017;
+      --navy:#071329;
+      --gold:#e2bf4b;
+      --card-bg:#ffffff15;
+    }
+
+    body{
+      margin:0;
+      font-family:'Poppins', sans-serif;
+      background:var(--navy);
+      color:white;
+    }
+
+    /* HEADER */
+    header{
+      background:var(--wine);
+      padding:18px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 2px 8px #00000040;
+      position:sticky;
+      top:0;
+      z-index:10;
+    }
+
+    header h1{
+      margin:0; 
+      font-size:24px; 
+      color:var(--gold);
+      font-weight:600;
+    }
+
+    nav a{
+      color:white;
+      margin-left:18px;
+      text-decoration:none;
+      font-weight:500;
+      transition:.2s;
+    }
+    nav a:hover{color:var(--gold);}    
+
+    .page{display:none; padding:25px;}
+    .active{display:block;}    
+
+    /* FILMES */
+    .filmes{
+      display:flex;
+      gap:25px;
+      flex-wrap:wrap;
+      justify-content:center;
+      margin-top:20px;
+    }
+
+    .filme{
+      background:var(--card-bg);
+      padding:12px;
+      border-radius:10px;
+      width:230px;
+      backdrop-filter:blur(3px);
+      transition:.25s;
+    }
+    .filme:hover{
+      transform:scale(1.03);
+      background:#ffffff25;
+    }
+
+    .equipe img{
+        width: 400px;
+        height: 600px;
+        justify-content: flex-end;
+    }
+
+    .poster img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+      border-radius:8px;
+    }
+
+    .filme h3{margin:10px 0 5px; font-size:18px;}
+
+    .btn{
+      background:var(--gold);
+      border:none;
+      padding:10px 12px;
+      margin-top:10px;
+      width:100%;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+      color:black;
+      transition:.2s;
+    }
+    .btn:hover{filter:brightness(1.15);}    
+
+    /* FORMULÁRIOS */
+    form{
+      max-width:380px;
+      background:#ffffff0f;
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0 2px 8px #00000040;
+    }
+
+    label{display:block; margin-top:12px; font-weight:500;}
+    input, textarea{
+      width:100%;
+      padding:10px;
+      margin-top:6px;
+      border:none;
+      border-radius:6px;
+      font-family:'Poppins', sans-serif;
+    }
+
+    @media(max-width:600px){
+      .filmes{justify-content:center;}
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CinePonto</h1>
+  <nav>
+    <a href="#home" data-page="home">Início</a>
+    <a href="#sobre" data-page="sobre">Sobre</a>
+    <a href="#equipe" data-page="equipe">Equipe</a>
+    <a href="#contato" data-page="contato">Contato</a>
+    <a href="#login" data-page="login">Login</a>
+    <a href="#cadastro" data-page="cadastro">Cadastro</a>
+  </nav>
+</header>
+
+<section id="home" class="page active">
+  <h2 style="color:var(--gold); font-size:26px;">Filmes em Cartaz</h2>
+  <div class="filmes">
+
+    <div class="filme">
+      <div class="poster">
+        <img src="assets/tdm.jpg" alt="Poster">
+      </div>
+      <h3>Um Truque de Mestre 3</h3>
+      <p>Sessão: 15h</p>
+      <p>Sala: 1</p>
+      <button class="btn">Comprar ingresso</button>
+    </div>
+
+    <div class="filme">
+      <div class="poster">
+        <img src="assets/wicked.jpg" alt="Poster">
+      </div>
+      <h3>Wicked: Parte 2</h3>
+      <p>Sessão: 17h30</p>
+      <p>Sala: 1</p>
+      <button class="btn">Comprar ingresso</button>
+    </div>
+
+    <div class="filme">
+      <div class="poster">
+        <img src="assets/oas.jpg" alt="Poster">
+      </div>
+      <h3>O Agente Secreto</h3>
+      <p>Sessão: 21h</p>
+      <p>Sala: 1</p>
+      <button class="btn">Comprar ingresso</button>
+
+    </div>
+
+        <div class="filme">
+      <div class="poster">
+        <img src="assets/fev.jpg" alt="Poster">
+      </div>
+      <h3>Faça Ela Voltar</h3>
+      <p>Sessão: 23h</p>
+      <p>Sala: 2</p>
+      <button class="btn">Comprar ingresso</button>
+    </div>
+
+        <div class="filme">
+      <div class="poster">
+        <img src="assets/otp.jpg" alt="Poster">
+      </div>
+      <h3>O Telefone Preto 2</h3>
+      <p>Sessão: 21h</p>
+      <p>Sala: 2</p>
+      <button class="btn">Comprar ingresso</button>
+    </div>
+
+        <div class="filme">
+      <div class="poster">
+        <img src="assets/os.jpg" alt="Poster">
+      </div>
+      <h3>o Sobrevivente</h3>
+      <p>Sessão: 16h</p>
+      <p>Sala: 2</p>
+      <button class="btn">Comprar ingresso</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="sobre" class="page">
+  <h2 style="color:var(--gold);">Sobre o Cinema</h2>
+  <p style="max-width:600px; line-height:1.6;">O CinePonto é um cinema de rua que resistiu à gourmetização das salas modernas, mantendo preços acessíveis, foco cultural e abrindo espaço para a comunidade local.</p>
+</section>
+
+<section id="equipe" class="page">
+  <h2 style="color:var(--gold);">Nossa Equipe</h2>
+  <p>O site foi realizado por Enzo Ballielo Galvani, Lara Carvalho de Barros e João Pedro Boszczowski Stabile.</p>
+  <div class="equipe"><img src="assets/equipe.jpeg"></div>
+</section>
+
+<section id="contato" class="page">
+  <h2 style="color:var(--gold);">Contato</h2>
+  <form>
+    <label>Nome</label>
+    <input type="text" placeholder="Seu nome">
+
+    <label>Email</label>
+    <input type="email" placeholder="email@exemplo.com">
+
+    <label>Mensagem</label>
+    <textarea rows="4"></textarea>
+
+    <button class="btn" style="margin-top:15px;">Enviar</button>
+  </form>
+</section>
+
+<section id="login" class="page">
+  <h2 style="color:var(--gold);">Login</h2>
+  <form>
+    <label>Email</label>
+    <input type="email">
+
+    <label>Senha</label>
+    <input type="password">
+
+    <button class="btn" style="margin-top:15px;">Entrar</button>
+  </form>
+</section>
+
+<section id="cadastro" class="page">
+  <h2 style="color:var(--gold);">Cadastro</h2>
+  <form>
+    <label>Nome</label>
+    <input type="text">
+
+    <label>Email</label>
+    <input type="email">
+
+    <label>Senha</label>
+    <input type="password">
+
+    <button class="btn" style="margin-top:15px;">Cadastrar</button>
+  </form>
+</section>
+
+<script>
+  const links = document.querySelectorAll('[data-page]');
+  const pages = document.querySelectorAll('.page');
+
+  links.forEach(link =>{
+    link.addEventListener('click', (e)=>{
+      e.preventDefault();
+      const page = link.getAttribute('data-page');
+
+      pages.forEach(p => p.classList.remove('active'));
+      document.getElementById(page).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
